@@ -1,0 +1,5 @@
+# backend project
+
+this project is for backend practice 
+
+[model link](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbWxmbDB0bkJibF9QaEZVV1lXbERiY2VaU1hOQXxBQ3Jtc0tta1htOEZPSnUxMlJQQTlrNnh0eVlsdnMzUGtaMmdaLVoxaGtxSkVFRllvOWMyTHpXclpGbVZVZUxsdnBOUC1lTGc4M1hiMkV4OTQyamdVNkhWY0k1Q2psRVBfZTZJWGtockFDVDJwVVhkRXZPSVBsMA&q=https%3A%2F%2Fapp.eraser.io%2Fworkspace%2FYtPqZ1VogxGy1jzIDkzj%3Forigin%3Dshare&v=9B4CvtzXRpc)
